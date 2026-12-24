@@ -1,0 +1,8 @@
+p 0.15  N 20  E0 -50.811570176 eV  residual 9.7e-05  d electrons per site 1.151256  1507 s
+  11+10: weight 0.441260, lowest level +0.058265 eV  1751 s
+  9+10: weight 0.558740, lowest level +0.016806 eV  2929 s
+  pole of Sigma between the levels -0.016806 and +0.058265 eV: at +0.022854 eV, weight 0.022524 eV^2
+  T 200 K  -Im Sigma(iw0) 0.6003  -Im Sigma(iw1) 0.7522 eV  ratio 0.7980
+  T 155 K  -Im Sigma(iw0) 0.6081  -Im Sigma(iw1) 0.6848 eV  ratio 0.8880
+  T 100 K  -Im Sigma(iw0) 0.6126  -Im Sigma(iw1) 0.6139 eV  ratio 0.9980
+  T  50 K  -Im Sigma(iw0) 0.4960  -Im Sigma(iw1) 0.6094 eV  ratio 0.8139
