@@ -28,3 +28,7 @@ python small.py 0.15 1                         # 8 CPU minutes, up to 4 GB
 python zero.py 0.15 20                         # 50 minutes with four threads on two busy cores, 6 GB
 python zero.py 0.26 18
 ```
+
+## License
+
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
